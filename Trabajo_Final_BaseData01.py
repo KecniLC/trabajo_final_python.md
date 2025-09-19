@@ -1,8 +1,6 @@
-#Importamos las librerías
 import pandas as pd
 import numpy as np
 
-# Crear datos de ejemplo, no le vi necesario colocarle nombre de clientes 
 data = {
     'Servicio': ['Mesa', 'Bar', 'Terraza', 'Mesa', 'Bar', 'Terraza', 'Mesa', 'Bar', 'Terraza', 'Mesa'],
     'Momento': ['Almuerzo', 'Almuerzo', 'Almuerzo', 'Cena', 'Cena', 'Cena', 'Cena', 'Almuerzo', 'Cena', 'Almuerzo'],
@@ -11,12 +9,12 @@ data = {
     'Cantidad': [1, 2, 1, 1, 3, 2, 1, 2, 1, 1]
 }
 
-# Crear DataFrame
+# crear el DATAFRAME
 df = pd.DataFrame(data)
 
-# Guardar como CSV
-df.to_csv('propinas.csv', index=False)
+# Aquí lo guarde en un excel
+df.to_excel('propinas.xlsx', index=False)
 
-print("Archivo propinas.csv creado exitosamente!")
+print("Archivo propinas.xlsx creado exitosamente!")
 print("\nContenido del archivo:")
 print(df)
