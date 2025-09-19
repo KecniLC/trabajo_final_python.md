@@ -4,7 +4,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # 1. Cargar datos
-df = pd.read_csv("propinas.csv")
+df = pd.read_excel("propinas.xlsx")
 
 # 2. Exploración inicial
 print("Primeras filas:")
@@ -57,4 +57,5 @@ plt.figure(figsize=(6,6))
 df.groupby("Momento")["Propina_total"].sum().plot(kind="pie", autopct="%1.1f%%", cmap="Set3")
 plt.title("Distribucion de Propinas por Momento del Día")
 plt.ylabel("")
+
 plt.show()
